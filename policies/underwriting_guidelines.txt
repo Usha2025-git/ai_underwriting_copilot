@@ -1,0 +1,158 @@
+================================================================================
+                    UNDERWRITING GUIDELINES - AVANT LENDING
+                         Internal Policy Document v2.1
+================================================================================
+
+SECTION 1: CREDIT SCORE REQUIREMENTS
+------------------------------------
+Credit scores are a primary factor in loan approval decisions.
+
+- EXCELLENT (750+): 
+  * Auto-approve eligible
+  * Best interest rates (5.5% - 6.5%)
+  * Maximum loan amounts available
+  * Minimal documentation required
+
+- GOOD (700-749):
+  * Standard approval process
+  * Competitive rates (6.5% - 7.5%)
+  * Full loan amounts available
+  * Standard documentation
+
+- FAIR (650-699):
+  * Manual review required
+  * Higher rates (7.5% - 9.0%)
+  * May require additional collateral
+  * Enhanced documentation needed
+
+- POOR (600-649):
+  * Senior underwriter review required
+  * Higher rates (9.0% - 12.0%)
+  * Reduced loan amounts
+  * Collateral typically required
+  * Co-signer may be needed
+
+- VERY POOR (Below 600):
+  * Generally decline
+  * Exceptions only with significant compensating factors
+  * Requires VP approval
+
+================================================================================
+
+SECTION 2: DEBT-TO-INCOME (DTI) RATIO LIMITS
+--------------------------------------------
+DTI is calculated as: (Monthly Debt Payments / Gross Monthly Income) x 100
+
+- EXCELLENT (Under 28%):
+  * Full approval recommended
+  * No additional scrutiny needed
+  * Eligible for maximum loan amounts
+
+- ACCEPTABLE (28% - 36%):
+  * Standard approval
+  * Suitable for most loan products
+  * No compensating factors required
+
+- ELEVATED (36% - 43%):
+  * Requires compensating factors such as:
+    - High credit score (720+)
+    - Significant cash reserves (6+ months)
+    - Stable employment history (5+ years)
+    - Low loan-to-value ratio
+
+- HIGH (Over 43%):
+  * Generally decline
+  * Qualified Mortgage (QM) threshold exceeded
+  * Exceptions require documented compensating factors
+  * Senior management approval required
+
+================================================================================
+
+SECTION 3: EMPLOYMENT REQUIREMENTS
+----------------------------------
+
+EMPLOYED APPLICANTS:
+- Minimum 2 years continuous employment preferred
+- Same employer for 2+ years is ideal
+- Job changes within same industry acceptable
+- Verify with recent pay stubs (last 30 days)
+- W-2 forms for past 2 years required
+
+SELF-EMPLOYED APPLICANTS:
+- Minimum 2 years business history required
+- Tax returns for past 2 years mandatory
+- Profit & Loss statements needed
+- Business license verification
+- 25% income variance adjustment may apply
+
+UNEMPLOYED APPLICANTS:
+- Generally decline for standard products
+- Exceptions with significant assets (12+ months reserves)
+- Retirement income may qualify
+- Requires senior underwriter approval
+
+================================================================================
+
+SECTION 4: LOAN-TO-VALUE (LTV) REQUIREMENTS
+-------------------------------------------
+
+- LTV under 80%: No PMI required, best terms
+- LTV 80-90%: PMI required, standard approval
+- LTV 90-95%: Enhanced review, higher rates
+- LTV over 95%: Generally decline, exceptions for FHA/VA
+
+================================================================================
+
+SECTION 5: COMPENSATING FACTORS
+-------------------------------
+When primary criteria are marginally not met, consider:
+
+1. Cash reserves exceeding 6 months of payments
+2. Low LTV ratio (under 70%)
+3. Significant additional income not counted
+4. Long-term employment stability (10+ years)
+5. History of managing similar debt successfully
+6. Substantial equity in other properties
+7. Co-borrower with strong credit profile
+
+================================================================================
+
+SECTION 6: RED FLAGS - AUTOMATIC DECLINE
+----------------------------------------
+The following require immediate decline:
+
+- Active bankruptcy (not discharged)
+- Foreclosure within past 3 years
+- Multiple recent credit inquiries (10+ in 6 months)
+- Fraud indicators on credit report
+- Unable to verify identity
+- Suspicious income documentation
+- Property in flood zone without insurance
+
+================================================================================
+
+SECTION 7: DOCUMENTATION REQUIREMENTS
+-------------------------------------
+
+STANDARD DOCUMENTATION:
+- Government-issued ID
+- Social Security verification
+- Pay stubs (last 30 days)
+- W-2 forms (past 2 years)
+- Bank statements (last 2 months)
+- Tax returns (if self-employed)
+
+ADDITIONAL FOR HIGH-VALUE LOANS (>$500,000):
+- Asset verification letters
+- Gift letter (if applicable)
+- Additional employment verification
+- Property appraisal by certified appraiser
+
+================================================================================
+
+Document Version: 2.1
+Last Updated: January 2024
+Approved By: Chief Risk Officer
+Next Review: July 2024
+
+================================================================================

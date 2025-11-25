@@ -1,0 +1,6 @@
+application_id,applicant_name,credit_score,income,loan_amount,employment_status,debt_to_income,loan_purpose,status,created_at
+LA001,John Smith,720,75000,250000,Employed,0.25,Home Purchase,pending,2024-01-10
+LA002,Jane Doe,650,55000,180000,Employed,0.35,Refinance,pending,2024-01-11
+LA003,Bob Johnson,580,45000,150000,Self-Employed,0.45,Debt Consolidation,pending,2024-01-12
+LA004,Alice Williams,780,95000,320000,Employed,0.20,Home Purchase,pending,2024-01-13
+LA005,Charlie Brown,620,62000,200000,Unemployed,0.40,Personal,pending,2024-01-14
